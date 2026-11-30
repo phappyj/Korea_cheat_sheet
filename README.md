@@ -17,7 +17,7 @@ Practical, price-checked Korea travel guides for visitors who would rather know 
 
 ## How it is built
 
-Static HTML, one stylesheet, one small vanilla-JS widget. No build step, no framework, no analytics, no cookies, no external fonts or trackers. Deployed by GitHub Pages from the `main` branch root.
+Static HTML, one stylesheet, one small vanilla-JS widget. No build step, no framework, no external fonts. A single Google Analytics 4 tag (`G-F9D050JHYL`) counts page views; the privacy policy describes it. Deployed by GitHub Pages from the `main` branch root.
 
 ```
 assets/css/styles.css      design system (paper / ink / coral, mobile first)
