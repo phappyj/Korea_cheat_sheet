@@ -2,7 +2,7 @@
 
 Practical, price-checked Korea travel guides for visitors who would rather know the number than ask the hotel desk.
 
-**Live site:** https://phappyj.github.io/korea-cheat-sheet/
+**Live site:** https://phappyj.github.io/Korea_cheat_sheet/
 
 ## What is here
 
