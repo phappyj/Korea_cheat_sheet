@@ -11,7 +11,7 @@
   var PLACES = {
     myeongdong: {
       label: "Myeongdong",
-      pick: "Two or more of you with luggage: the 6015 limousine stops within a block of most Myeongdong hotels for ₩17,000 each. Solo with a small bag: all-stop AREX plus one transfer saves about ₩10,700.",
+      pick: "Two or more of you with luggage: the 6015 limousine stops within a block of most Myeongdong hotels for ₩17,000 each. Solo with a small bag: all-stop AREX plus one transfer saves about {save}.",
       options: [
         {
           name: "AREX Express", tag: "fastest rail",
@@ -42,7 +42,7 @@
 
     hongdae: {
       label: "Hongdae",
-      pick: "Hongdae is the one place where the cheap option is also the fast one: all-stop AREX runs straight there in about 47 minutes for ₩4,650. Take a cab only if you land after 23:30.",
+      pick: "Hongdae is the one place where the cheap option is also the fast one: all-stop AREX runs straight there in about 47 minutes for {fare}. Take a cab only if you land after 23:30.",
       options: [
         {
           name: "AREX Express", tag: "not for Hongdae", noStop: true,
@@ -84,7 +84,7 @@
         {
           name: "AREX + Line 9 express", tag: "best value",
           fare: { t1: 5900, t2: 6600 }, time: [70, 85],
-          meta: "All-stop to Gimpo Airport (₩4,350) then Line 9 express to Sinnonhyeon",
+          meta: "All-stop to Gimpo Airport, then Line 9 express to Sinnonhyeon",
           note: "Line 9 express trains skip every other stop; check the platform sign before boarding."
         },
         {
@@ -115,7 +115,7 @@
         {
           name: "AREX All-stop", tag: "best value",
           fare: { t1: 6300, t2: 6900 }, time: [75, 85],
-          meta: "₩4,750 to Seoul Station + subway to Seongsu (~₩1,550)",
+          meta: "All-stop to Seoul Station, then the subway to Seongsu",
           note: "Slightly slower than the express and about half the price."
         },
         {
@@ -185,7 +185,14 @@
     }).join("");
 
     var pick = document.getElementById("finder-pick");
-    if (pick) pick.textContent = dst.pick;
+    if (pick) {
+      var allStop = dst.options.filter(function (o) { return o.tag === "best value"; })[0];
+      var fareNow = allStop ? (state.terminal === "t2" ? allStop.fare.t2 : allStop.fare.t1) : 0;
+      var save = fareNow ? 17000 - fareNow : 0;
+      pick.textContent = dst.pick
+        .replace("{fare}", won(fareNow))
+        .replace("{save}", won(save));
+    }
   }
 
   function bindChips() {
