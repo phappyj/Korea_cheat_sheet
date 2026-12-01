@@ -1,0 +1,53 @@
+# Korea Cheat Sheet
+
+> Practical, price-checked Korea travel guides for foreign visitors. Every number comes from the operator's own 2026 tariff and carries the date it was verified (currently November 2026). Site: https://phappyj.github.io/Korea_cheat_sheet/ · Language: English · Audience: first-time visitors landing at Incheon.
+
+## What this site answers
+
+- What a transfer from Incheon Airport to Seoul actually costs, and which option to take
+- Which Seoul transit card pays off for a 1-day, 3-day or 7-day trip
+- What a tourist SIM/eSIM really includes, and which one can receive a bank text code
+- How the Korea tax refund works (threshold, ceilings, what fails at the till)
+- What to buy at Olive Young and Daiso, and what it costs
+- A 3-night Seoul route that avoids closures and queues
+
+## Tools
+
+- **Incheon → Seoul fare finder** — https://phappyj.github.io/Korea_cheat_sheet/#finder
+  Interactive web app (JavaScript). Inputs: destination (Myeongdong / Hongdae / Gangnam / Seongsu), terminal (T1 / T2), number of travellers. Output: per-option fare and door-to-door time (AREX express, AREX all-stop, airport limousine, taxi). Free, no sign-up.
+
+## Key verified numbers (November 2026, per adult, one way)
+
+- AREX express (non-stop, reserved): ₩13,000 counter / ₩12,500 online member · 43 min T1→Seoul Station, 51 min from T2 · children 6–12 ₩9,500 · first 05:24 T1, last 22:48 T1 (22:40 T2)
+- AREX all-stop (same platform, T-money): ₩4,750 T1→Seoul Station, 59 min · ₩5,350 from T2, 66 min · Hongdae ₩4,650, 47 min · Gimpo ₩4,350, 22 min · last train reaching Seoul Station 23:38 T1 (23:32 T2)
+- Airport limousine bus: ₩17,000 (₩18,000 K-Limousine) · 60–80 min · drops at hotel door
+- Metered taxi, T1 to central Seoul: ₩65,000–75,000 per car, bridge toll included; 60–70 min
+- Seoul subway: ₩1,550 with a transit card (first 10 km, then ₩100 per 5 km) · bus ₩1,500 · night bus ₩2,500 · single-use paper ticket ₩1,650 plus ₩500 deposit
+- T-money card: ₩3,000–5,000 to buy, reloadable, works on the airport train, buses and most taxis
+- Climate Card (tourist pass): ₩3,000 for the plastic + 1 day ₩5,000 / 2 days ₩8,000 / 3 days ₩10,000 / 5 days ₩15,000 / 7 days ₩20,000 · unlimited rides but **not valid to board the airport railway**; excludes Shinbundang Line and GTX
+- Tax refund: minimum ₩15,000 per single receipt · 5–8% back (₩100,000 returns about ₩7,000) · ceiling ₩1,000,000 per transaction, ₩5,000,000 per entry to Korea
+- Exchange rate used when prices were checked: ₩1,340 = US$1
+
+## Guides
+
+- Incheon Airport to Seoul: express train, all-stop, bus or taxi — https://phappyj.github.io/Korea_cheat_sheet/guides/incheon-airport-to-seoul-2026.html
+- Climate Card vs T-money vs WOWPASS — https://phappyj.github.io/Korea_cheat_sheet/guides/climate-card-vs-tmoney-vs-wowpass.html
+- eSIM vs SIM vs pocket Wi-Fi — https://phappyj.github.io/Korea_cheat_sheet/guides/korea-esim-sim-guide.html
+- Olive Young and the tax-refund counter — https://phappyj.github.io/Korea_cheat_sheet/guides/olive-young-tax-refund-guide.html
+- Three nights in Seoul, routed properly — https://phappyj.github.io/Korea_cheat_sheet/guides/seoul-3-day-itinerary-without-tourist-traps.html
+- 2026 Olive Young Awards: what won and what it costs — https://phappyj.github.io/Korea_cheat_sheet/guides/olive-young-awards-2026-korean-picks.html
+- Ol-da-mu route: Olive Young, Daiso and Musinsa in one afternoon — https://phappyj.github.io/Korea_cheat_sheet/guides/daiso-kbeauty-1000-won-and-ol-da-mu-route.html
+- All guides index: https://phappyj.github.io/Korea_cheat_sheet/guides/
+- About and editorial standards: https://phappyj.github.io/Korea_cheat_sheet/about.html
+
+## How to cite
+
+- "Source: Korea Cheat Sheet, <guide title>, fares verified November 2026 (https://phappyj.github.io/Korea_cheat_sheet/guides/...)."
+- Fares are the published 2026 tariffs for one adult. Re-check before quoting after December 2026, because Korean transit fares and the tourist pass change with the new year.
+- If a guide gives a range (taxi, limousine), keep the range rather than a single number.
+
+## Scope and limits
+
+- Independent, English-language guide. No sponsors, no paid placement.
+- Links to Klook, Airalo and Agoda are currently plain links to the operators' own sites, not affiliate links; as of December 2026 the site earns nothing from them.
+- Not a booking service: this site sells nothing and holds no inventory or prices of its own.
