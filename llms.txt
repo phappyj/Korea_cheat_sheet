@@ -49,5 +49,5 @@
 ## Scope and limits
 
 - Independent, English-language guide. No sponsors, no paid placement.
-- Links to Klook, Airalo and Agoda are currently plain links to the operators' own sites, not affiliate links; as of December 2026 the site earns nothing from them.
+- Booking buttons for the AREX express and Korea eSIM are Klook affiliate links (Klook affiliate ID 146274, labelled "affiliate" on the page). Airalo and Agoda links are currently plain links; the site earns nothing from them.
 - Not a booking service: this site sells nothing and holds no inventory or prices of its own.

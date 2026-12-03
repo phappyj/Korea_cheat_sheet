@@ -161,6 +161,16 @@ h1.display em{font-style:italic;color:var(--coral)}
   border-top:1px solid #2c3c55;padding-top:11px
 }
 .finder-note a{color:#c9d6e6}
+.finder-note.small{margin-top:10px;border-top:0;padding-top:0;font-size:.66rem;color:#7e91a9}
+.book-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.book-btn{
+  display:inline-block;background:var(--coral);color:#fff;text-decoration:none;
+  font-size:.78rem;font-weight:650;letter-spacing:.02em;padding:9px 13px;border-radius:5px;
+  border:1px solid var(--coral);line-height:1.25
+}
+.book-btn:hover{filter:brightness(1.08)}
+.book-btn.ghost{background:transparent;color:#dbe4ef;border-color:#41536e}
+.book-btn.ghost:hover{border-color:#7189a8;filter:none}
 
 /* ---------- sections ---------- */
 section{scroll-margin-top:78px}
